@@ -74,6 +74,24 @@
 		)
 		(symbol "ESP32-C3_SuperMini_0_0"
 			(pin bidirectional line
+				(at -2.54 -16.51 0)
+				(length 2.54)
+				(name "GPIO0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
 				(at -2.54 -13.97 0)
 				(length 2.54)
 				(name "GPIO1"

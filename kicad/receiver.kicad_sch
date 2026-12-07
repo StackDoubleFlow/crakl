@@ -1197,6 +1197,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1408,6 +1609,24 @@
 				)
 			)
 			(symbol "ESP32-C3_SuperMini_0_0"
+				(pin bidirectional line
+					(at -2.54 -16.51 0)
+					(length 2.54)
+					(name "GPIO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin bidirectional line
 					(at -2.54 -13.97 0)
 					(length 2.54)
@@ -3889,7 +4108,7 @@
 		(uuid "04f82a6f-cf82-431e-94e4-b1f77719525d")
 	)
 	(junction
-		(at 109.22 50.8)
+		(at 115.57 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "086d7a47-e4a6-45c3-898d-944ef23d324e")
@@ -3913,10 +4132,22 @@
 		(uuid "1eb48a51-0d62-4f98-ab74-0df03b455932")
 	)
 	(junction
+		(at 92.71 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28648e69-7331-4483-b780-dc3f878b5b2d")
+	)
+	(junction
 		(at 166.37 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29a965fb-d239-4996-b7a4-00f994ed6924")
+	)
+	(junction
+		(at 115.57 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c6306eb-b7ae-4dc3-82f7-a0f1841022f7")
 	)
 	(junction
 		(at 100.33 151.13)
@@ -3979,7 +4210,7 @@
 		(uuid "5809c83f-8f58-413c-a197-0e21bedf0ba6")
 	)
 	(junction
-		(at 134.62 38.1)
+		(at 140.97 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58a46baa-1187-4305-b82d-17c014a99139")
@@ -4003,12 +4234,6 @@
 		(uuid "6e8340b4-b48d-408a-9db7-b2d60d3f2cd5")
 	)
 	(junction
-		(at 86.36 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f9ec263-0a13-47b2-88a9-58836c7c2a1a")
-	)
-	(junction
 		(at 132.08 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4021,7 +4246,7 @@
 		(uuid "8edbd06d-7bed-445a-8743-a030a8c96b1c")
 	)
 	(junction
-		(at 134.62 50.8)
+		(at 140.97 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "980970ce-aeae-4584-a312-75a21e6526ab")
@@ -4057,7 +4282,7 @@
 		(uuid "bab62536-8267-4788-943a-2b412fe523ae")
 	)
 	(junction
-		(at 86.36 43.18)
+		(at 92.71 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d17def6c-63e5-4a15-aefa-f028fd9d4447")
@@ -4113,6 +4338,10 @@
 	(no_connect
 		(at 241.3 115.57)
 		(uuid "df796133-72b0-4121-b7bc-5f0d0645c12b")
+	)
+	(no_connect
+		(at 215.9 123.19)
+		(uuid "ef7c0cf8-9176-4770-9273-26611f40fde9")
 	)
 	(no_connect
 		(at 241.3 125.73)
@@ -4177,6 +4406,16 @@
 			(type default)
 		)
 		(uuid "1187189e-59b6-46a1-9c04-12eafd044b82")
+	)
+	(wire
+		(pts
+			(xy 137.16 31.75) (xy 135.89 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11fd5126-bb17-4c7c-a12b-84c039b02343")
 	)
 	(wire
 		(pts
@@ -4250,7 +4489,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 43.18) (xy 86.36 43.18)
+			(xy 95.25 49.53) (xy 92.71 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4287,6 +4526,16 @@
 			(type default)
 		)
 		(uuid "2b9d122d-07da-44a5-8a6f-ce56cfa935b3")
+	)
+	(wire
+		(pts
+			(xy 137.16 31.75) (xy 137.16 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bfc7bcd-b33a-4429-83d2-b5bf9a3aff37")
 	)
 	(wire
 		(pts
@@ -4330,7 +4579,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 43.18) (xy 86.36 50.8)
+			(xy 125.73 31.75) (xy 128.27 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b2cecf-0587-4a2a-8734-34552562699a")
+	)
+	(wire
+		(pts
+			(xy 92.71 49.53) (xy 92.71 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4440,7 +4699,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 40.64) (xy 144.78 50.8)
+			(xy 151.13 46.99) (xy 151.13 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4480,7 +4739,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 38.1) (xy 144.78 38.1)
+			(xy 140.97 44.45) (xy 151.13 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4587,6 +4846,16 @@
 			(type default)
 		)
 		(uuid "71a2b30f-37a7-4c99-8336-e5b850a59d9e")
+	)
+	(wire
+		(pts
+			(xy 115.57 31.75) (xy 118.11 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72cb3321-6af3-4ca0-9577-9231bbecbf13")
 	)
 	(wire
 		(pts
@@ -4710,7 +4979,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 48.26) (xy 134.62 50.8)
+			(xy 140.97 54.61) (xy 140.97 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4760,7 +5029,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 22.86) (xy 86.36 25.4)
+			(xy 92.71 29.21) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4810,7 +5079,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 38.1) (xy 134.62 40.64)
+			(xy 140.97 44.45) (xy 140.97 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4820,7 +5089,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 38.1) (xy 134.62 38.1)
+			(xy 125.73 44.45) (xy 140.97 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4900,6 +5169,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 49.53) (xy 125.73 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a75a8b7b-5887-432a-917e-312e90071568")
+	)
+	(wire
+		(pts
 			(xy 111.76 151.13) (xy 100.33 151.13)
 		)
 		(stroke
@@ -4920,7 +5199,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 50.8) (xy 109.22 50.8)
+			(xy 140.97 57.15) (xy 115.57 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4940,7 +5219,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 43.18) (xy 99.06 43.18)
+			(xy 102.87 49.53) (xy 105.41 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4950,7 +5229,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 33.02) (xy 109.22 25.4)
+			(xy 115.57 39.37) (xy 115.57 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4990,7 +5269,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 48.26) (xy 109.22 50.8)
+			(xy 115.57 54.61) (xy 115.57 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5140,7 +5419,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 50.8) (xy 109.22 50.8)
+			(xy 92.71 57.15) (xy 115.57 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5190,7 +5469,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 50.8) (xy 134.62 50.8)
+			(xy 151.13 57.15) (xy 140.97 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5260,16 +5539,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 25.4) (xy 86.36 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8afcfd0-bc0a-4dcb-9f57-b1a8b9225d30")
-	)
-	(wire
-		(pts
 			(xy 147.32 138.43) (xy 166.37 138.43)
 		)
 		(stroke
@@ -5320,7 +5589,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 35.56) (xy 86.36 43.18)
+			(xy 92.71 39.37) (xy 92.71 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5420,7 +5689,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 50.8) (xy 109.22 53.34)
+			(xy 115.57 57.15) (xy 115.57 59.69)
 		)
 		(stroke
 			(width 0)
@@ -5440,7 +5709,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 25.4) (xy 86.36 25.4)
+			(xy 115.57 31.75) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5639,7 +5908,7 @@
 		(uuid "932f1428-2924-4ef1-9fb4-4e2043a06a6b")
 	)
 	(label "VBAT"
-		(at 120.65 38.1 0)
+		(at 127 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5740,7 +6009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06e8e07d-c6be-499e-9eaf-8d6024824bc5")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR033"
 			(at 64.77 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +6069,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR024")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -5818,7 +6087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09cb85d7-49f0-4757-8ee4-56c5c9c0079e")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 26.035 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5889,7 +6158,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -5907,7 +6176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1030aaae-0698-46fd-8ee3-c73750a5b195")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG07"
 			(at 52.705 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5968,7 +6237,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#FLG06")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -5976,7 +6245,7 @@
 	)
 	(symbol
 		(lib_id "Battery_Management:MCP73831-2-OT")
-		(at 109.22 40.64 0)
+		(at 115.57 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5986,8 +6255,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17f6acf2-97d3-4c23-986f-9e9cf3504d7f")
-		(property "Reference" "U4"
-			(at 111.3633 30.48 0)
+		(property "Reference" "U5"
+			(at 117.7133 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5998,7 +6267,7 @@
 			)
 		)
 		(property "Value" "MCP73831-2-OT"
-			(at 111.3633 33.02 0)
+			(at 117.7133 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6009,7 +6278,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 110.49 46.99 0)
+			(at 116.84 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6022,7 +6291,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
-			(at 109.22 58.928 0)
+			(at 115.57 65.278 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6033,7 +6302,7 @@
 			)
 		)
 		(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package"
-			(at 109.22 40.64 0)
+			(at 115.57 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6061,7 +6330,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -6079,7 +6348,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "368b26d2-9931-450a-a224-3b8e094f5860")
-		(property "Reference" "C25"
+		(property "Reference" "C21"
 			(at 113.03 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,7 +6410,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C25")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -6159,7 +6428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c376a22-9cf0-4483-86d0-50b01b5d57b2")
-		(property "Reference" "C26"
+		(property "Reference" "C23"
 			(at 140.97 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6221,7 +6490,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C26")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -6239,7 +6508,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40020ba9-349b-4fe5-b289-2090404c0b40")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 246.38 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6303,7 +6572,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6321,7 +6590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "422fa920-b4c7-45c7-8534-516b248d46c2")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR053"
 			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6381,7 +6650,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR029")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -6398,7 +6667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42fcae1b-2a4e-4a61-89eb-680cb45051e0")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR040"
 			(at 119.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6459,7 +6728,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR050")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -6477,7 +6746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43a9d427-556d-48ae-81bb-969585d7397c")
-		(property "Reference" "R8"
+		(property "Reference" "R4"
 			(at 27.94 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6810,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "R8")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -6559,7 +6828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "467d8c7a-1674-456e-adf7-dca3ecd7b601")
-		(property "Reference" "C23"
+		(property "Reference" "C19"
 			(at 113.03 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6890,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C23")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -6639,7 +6908,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b6d8d9b-f027-42f8-9feb-212e5375ff5e")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR051"
 			(at 228.6 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6699,7 +6968,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR046")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -6717,7 +6986,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b6f9d69-75c7-4f4d-ae02-8c60c62ff219")
-		(property "Reference" "C19"
+		(property "Reference" "C27"
 			(at 257.81 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6781,7 +7050,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C19")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -6799,7 +7068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d5d562e-76e3-4678-8152-dcd5899e2935")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 246.38 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6863,7 +7132,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -6881,7 +7150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50c9c4f0-f0e0-45f0-be4b-53f571eb1189")
-		(property "Reference" "C24"
+		(property "Reference" "C20"
 			(at 113.03 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6943,7 +7212,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C24")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -6961,7 +7230,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "599a06b9-09b3-4c29-952f-22378ae534e2")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR043"
 			(at 147.32 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7021,7 +7290,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR052")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -7038,7 +7307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6505005f-98e6-43e6-bc0b-f098188675c3")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR026"
 			(at 25.4 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7098,7 +7367,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR039")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -7116,7 +7385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "670c9b55-e069-45ed-ab49-987694f067ad")
-		(property "Reference" "U5"
+		(property "Reference" "U6"
 			(at 224.79 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,7 +7482,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -7231,7 +7500,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68b845a5-eeac-4b70-ac8d-a97e49c0ce80")
-		(property "Reference" "C27"
+		(property "Reference" "C24"
 			(at 140.97 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7293,7 +7562,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C27")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -7310,7 +7579,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a089ab3-9ea8-4156-8e58-e45c58cc5541")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR025"
 			(at 25.4 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7370,7 +7639,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR036")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7388,7 +7657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71ae13a9-a1a9-4eee-9a40-0de1673a694e")
-		(property "Reference" "C21"
+		(property "Reference" "C25"
 			(at 147.32 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7450,7 +7719,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C21")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -7468,7 +7737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73fc3171-6ce4-4832-9b6e-82ba9773aeab")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR047"
 			(at 193.04 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7528,7 +7797,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR032")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -7545,7 +7814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "827486c6-df24-486a-af99-960766216c68")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR030"
 			(at 57.15 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7605,7 +7874,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR035")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7623,7 +7892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82e7bcee-5a98-4a01-a454-ed0b9aebc017")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR050"
 			(at 228.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7683,7 +7952,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR045")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -7701,7 +7970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8431086d-6810-4b2c-9614-a1b25934aa4c")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG08"
 			(at 66.675 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7762,7 +8031,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#FLG05")
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -7780,7 +8049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84d3f40e-be55-4000-9f73-6f6ed78930d0")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR042"
 			(at 133.35 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7840,7 +8109,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR051")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -7858,7 +8127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87c6b225-cf34-414a-8239-73e7d6d1037b")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 241.3 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +8191,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -7940,7 +8209,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d91912b-4c96-444d-8ee4-8a4fcca12b59")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR037"
 			(at 106.68 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8000,7 +8269,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR049")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -8018,7 +8287,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fb197b6-750f-4f3d-8159-d7ba9cd3880e")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR038"
 			(at 106.68 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8078,7 +8347,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR043")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -8096,7 +8365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90500409-aefc-4442-a5b6-213e587ddd10")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR048"
 			(at 203.2 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8156,7 +8425,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR031")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -8174,7 +8443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95220ca0-137b-4d8b-abf7-5676d0ee5772")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR036"
 			(at 106.68 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8234,7 +8503,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR048")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -8252,7 +8521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99c54589-1f69-4046-8c23-5c20a3ba9e2a")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG05"
 			(at 29.21 84.455 0)
 			(hide yes)
 			(show_name no)
@@ -8313,7 +8582,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#FLG08")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -8331,7 +8600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9df70c47-6869-4066-aebd-2c9b80a398ae")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 29.845 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8396,7 +8665,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -8414,7 +8683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a17a2e9b-972f-4b05-a2ed-4d95165a297d")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 40.64 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,7 +8775,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -8596,7 +8865,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 92.71 43.18 90)
+		(at 99.06 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8606,8 +8875,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b12e9d21-0d4e-4ac7-a850-8e606eb71336")
-		(property "Reference" "R4"
-			(at 92.71 36.83 90)
+		(property "Reference" "R5"
+			(at 99.06 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8617,7 +8886,7 @@
 			)
 		)
 		(property "Value" "5k"
-			(at 92.71 39.37 90)
+			(at 99.06 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8627,7 +8896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 44.958 90)
+			(at 99.06 51.308 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8638,7 +8907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 43.18 0)
+			(at 99.06 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +8918,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 92.71 43.18 0)
+			(at 99.06 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8668,7 +8937,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8685,7 +8954,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b33d8e7b-c5cf-4387-ad53-aa2946ae2304")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR032"
 			(at 63.5 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8745,7 +9014,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR037")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -8763,7 +9032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbe40a78-6cd1-4bfc-b9dd-cc5f36057508")
-		(property "Reference" "C22"
+		(property "Reference" "C18"
 			(at 113.03 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8825,7 +9094,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C22")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -8843,7 +9112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c228cae2-2fb9-4f25-aa8e-f2a40586db10")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR041"
 			(at 124.46 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -8903,7 +9172,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR040")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8920,7 +9189,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c22f10a3-b3d5-446e-9e3e-d0931be3d482")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR028"
 			(at 50.8 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8980,7 +9249,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR026")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8997,7 +9266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c457d012-d88c-47f4-9423-319fc174d938")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR031"
 			(at 57.15 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9057,7 +9326,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR038")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9075,7 +9344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c67f31c8-0493-4fb6-bd08-a9b7efc0114d")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR049"
 			(at 227.33 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9135,7 +9404,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR030")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -9152,7 +9421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c78dcd44-1531-42c8-b98c-0c32bb6ac72f")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR045"
 			(at 166.37 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -9212,7 +9481,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR041")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -9229,7 +9498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c82960e4-b632-4101-b438-f9bd7bc5f559")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR046"
 			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9289,7 +9558,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR042")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -9307,7 +9576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c956cdd5-688b-426b-9fa5-75eabbcdee61")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG06"
 			(at 46.99 37.465 0)
 			(hide yes)
 			(show_name no)
@@ -9368,7 +9637,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#FLG04")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -9376,7 +9645,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 134.62 44.45 0)
+		(at 140.97 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9386,8 +9655,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb33c23f-9c97-4038-a1b5-be588ddc8e4f")
-		(property "Reference" "C17"
-			(at 138.43 43.1799 0)
+		(property "Reference" "C22"
+			(at 144.78 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9398,7 +9667,7 @@
 			)
 		)
 		(property "Value" "4u7"
-			(at 138.43 45.7199 0)
+			(at 144.78 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9409,7 +9678,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.5852 48.26 0)
+			(at 141.9352 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +9689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 44.45 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,7 +9700,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 134.62 44.45 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9450,7 +9719,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C17")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -9536,6 +9805,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 132.08 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d29e4b0c-28bf-48cc-b2f3-11642404d836")
+		(property "Reference" "R6"
+			(at 132.08 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 132.08 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 29.972 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "86d6ce1b-ee00-4996-8394-6d1d3a8d208b")
+		)
+		(pin "1"
+			(uuid "bd56c67a-717c-4470-9aba-4040b60a87b9")
+		)
+		(instances
+			(project "crakl"
+				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "crakl:ESP32-C3_SuperMini")
 		(at 218.44 106.68 0)
 		(unit 1)
@@ -9546,7 +9895,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3e82439-311d-4dfa-8449-101bae4d8adf")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 235.966 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9657,10 +10006,13 @@
 		(pin "1"
 			(uuid "f02f1629-bdb9-4193-a97d-ddbbe12ca518")
 		)
+		(pin "0"
+			(uuid "abc82a1b-4175-4806-9be6-ce92572460ad")
+		)
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -9678,7 +10030,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8de40ff-684f-4d67-baa9-5823a2aebc19")
-		(property "Reference" "C20"
+		(property "Reference" "C26"
 			(at 196.85 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9742,7 +10094,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C20")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -9760,7 +10112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dacdd523-8129-4a0a-88c6-248a7a4746dd")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR052"
 			(at 254 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9820,7 +10172,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR033")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -9837,7 +10189,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc95df15-565a-471f-bb3b-5f6675a023ac")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR029"
 			(at 57.15 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9897,7 +10249,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR034")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9915,7 +10267,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e238f0b8-ba2d-4a09-a61c-6fd64899f55f")
-		(property "Reference" "U7"
+		(property "Reference" "U4"
 			(at 141.8433 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10059,15 +10411,15 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "U7")
+					(reference "U4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 109.22 53.34 0)
+		(lib_id "Device:LED")
+		(at 121.92 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10076,10 +10428,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e62ed9db-bc5a-4701-bf2f-91706c8c58d5")
-		(property "Reference" "#PWR028"
-			(at 109.22 59.69 0)
-			(hide yes)
+		(uuid "e5496cb4-4dda-44ad-8177-ef9f60553c87")
+		(property "Reference" "D1"
+			(at 123.5075 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10088,8 +10439,8 @@
 				)
 			)
 		)
-		(property "Value" "RX_GND"
-			(at 109.22 58.42 0)
+		(property "Value" "LED"
+			(at 123.5075 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10099,7 +10450,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 53.34 0)
+			(at 121.92 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10110,7 +10461,99 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 53.34 0)
+			(at 121.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 121.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 121.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8697b6ad-e82a-4e49-9f4b-1f88ac65670f")
+		)
+		(pin "2"
+			(uuid "2ede8720-bd58-4ca9-aaa5-410be38eea58")
+		)
+		(instances
+			(project "crakl"
+				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e62ed9db-bc5a-4701-bf2f-91706c8c58d5")
+		(property "Reference" "#PWR039"
+			(at 115.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RX_GND"
+			(at 115.57 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10121,7 +10564,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 53.34 0)
+			(at 115.57 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10137,7 +10580,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR028")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -10155,7 +10598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e70583ef-866d-49d3-8b56-dd0162e37913")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR044"
 			(at 154.94 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10215,7 +10658,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR047")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -10223,7 +10666,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 86.36 31.75 0)
+		(at 92.71 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10231,10 +10674,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ed5d25d4-073b-42b9-ac0c-9dc93a0f3bca")
-		(property "Reference" "C18"
-			(at 90.17 30.4799 0)
+		(property "Reference" "C17"
+			(at 96.52 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10245,7 +10687,7 @@
 			)
 		)
 		(property "Value" "4u7"
-			(at 90.17 33.0199 0)
+			(at 96.52 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10256,7 +10698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.3252 35.56 0)
+			(at 93.6752 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10267,7 +10709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 31.75 0)
+			(at 92.71 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10278,7 +10720,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 86.36 31.75 0)
+			(at 92.71 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10297,7 +10739,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "C18")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10315,7 +10757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f14264bd-af06-47a5-b89c-c5cdd695ef92")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR035"
 			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10375,7 +10817,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR044")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -10383,7 +10825,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 149.86 38.1 0)
+		(at 156.21 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10393,8 +10835,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4895a9c-3ee7-412d-a49b-0890783a2880")
-		(property "Reference" "J1"
-			(at 152.4 38.0999 0)
+		(property "Reference" "J5"
+			(at 158.75 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10405,7 +10847,7 @@
 			)
 		)
 		(property "Value" "BAT_JST"
-			(at 152.4 40.6399 0)
+			(at 158.75 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10416,7 +10858,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 149.86 38.1 0)
+			(at 156.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10427,7 +10869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 38.1 0)
+			(at 156.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10438,7 +10880,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 149.86 38.1 0)
+			(at 156.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10457,7 +10899,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "J1")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -10474,7 +10916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6222a86-2b4e-4c96-b3e5-f2317696f252")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR027"
 			(at 46.99 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10535,7 +10977,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR053")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10543,7 +10985,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 86.36 22.86 0)
+		(at 92.71 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10553,8 +10995,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd265d5d-0ce9-4fe3-80d8-02079a505299")
-		(property "Reference" "#PWR027"
-			(at 86.36 26.67 0)
+		(property "Reference" "#PWR034"
+			(at 92.71 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10565,7 +11007,7 @@
 			)
 		)
 		(property "Value" "CHARGE_5V"
-			(at 88.9 21.5899 0)
+			(at 95.25 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10576,7 +11018,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 22.86 0)
+			(at 92.71 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10587,7 +11029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 22.86 0)
+			(at 92.71 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10598,7 +11040,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 86.36 22.86 0)
+			(at 92.71 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10614,7 +11056,7 @@
 		(instances
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/c15fd3d2-16ab-4271-9a18-03a8d695b84e"
-					(reference "#PWR027")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
