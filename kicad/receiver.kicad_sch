@@ -7825,7 +7825,7 @@
 				)
 			)
 		)
-		(property "Value" "RX_AGND"
+		(property "Value" "RX_GNDA"
 			(at 57.15 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8620,7 +8620,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3523N_Horizontal"
 			(at 31.75 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9432,7 +9432,7 @@
 				)
 			)
 		)
-		(property "Value" "RX_AGND"
+		(property "Value" "RX_GNDA"
 			(at 166.37 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9509,7 +9509,7 @@
 				)
 			)
 		)
-		(property "Value" "RX_AGND"
+		(property "Value" "RX_GNDA"
 			(at 166.37 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)

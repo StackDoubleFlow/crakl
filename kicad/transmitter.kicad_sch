@@ -315,14 +315,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Audio:AudioJack3"
+		(symbol "Connector_Audio:AudioJack3_Switch"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 8.89 0)
+				(at 0 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -331,8 +331,8 @@
 					)
 				)
 			)
-			(property "Value" "AudioJack3"
-				(at 0 6.35 0)
+			(property "Value" "AudioJack3_Switch"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -363,7 +363,7 @@
 					)
 				)
 			)
-			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched Poles (Normalling)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -374,7 +374,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+			(property "ki_keywords" "audio jack receptacle stereo headphones connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -396,10 +396,10 @@
 					)
 				)
 			)
-			(symbol "AudioJack3_0_1"
+			(symbol "AudioJack3_Switch_0_1"
 				(rectangle
 					(start -5.08 -5.08)
-					(end -6.35 -2.54)
+					(end -6.35 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -410,7 +410,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
+						(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 0) (xy 2.54 0)
 					)
 					(stroke
 						(width 0.254)
@@ -422,7 +422,19 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
+						(xy -1.27 4.826) (xy -1.016 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -432,9 +444,33 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 0.508 -0.254) (xy 0.762 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -5.334) (xy 2.032 -5.842)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(rectangle
-					(start 2.54 3.81)
-					(end -5.08 -5.08)
+					(start 2.54 6.35)
+					(end -5.08 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -445,7 +481,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
+						(xy 2.54 5.08) (xy -2.54 5.08) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -455,8 +491,44 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy -1.27 2.54) (xy -1.27 4.826) (xy -1.524 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 0.508 -2.54) (xy 0.508 -0.254) (xy 0.254 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -7.62) (xy 1.778 -7.62) (xy 1.778 -5.334) (xy 1.524 -5.842)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "AudioJack3_1_1"
+			(symbol "AudioJack3_Switch_1_1"
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
@@ -476,7 +548,25 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "RN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -494,7 +584,25 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -504,6 +612,24 @@
 						)
 					)
 					(number "T"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "TN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2534,7 +2660,7 @@
 	)
 	(text "1/4\" TRS Audio Jack"
 		(exclude_from_sim no)
-		(at 60.198 185.42 0)
+		(at 59.182 185.42 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2587,16 +2713,16 @@
 		(uuid "042451c5-a8b5-4662-8f32-215c43abfa32")
 	)
 	(junction
+		(at 68.58 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cf3df5f-12d5-45ea-ac75-dcf6d770e680")
+	)
+	(junction
 		(at 154.94 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fdffde3-7b01-43fe-88d3-b1f55e6ec68f")
-	)
-	(junction
-		(at 68.58 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35fee423-8f7c-4eba-a940-ec119696a729")
 	)
 	(junction
 		(at 64.77 125.73)
@@ -2743,12 +2869,20 @@
 		(uuid "0bf906b7-4ea5-4637-87a7-33ae6dc74c6f")
 	)
 	(no_connect
+		(at 54.61 171.45)
+		(uuid "0e3c48dc-91e1-43d5-a03b-417fb83d8681")
+	)
+	(no_connect
 		(at 167.64 118.11)
 		(uuid "0fa81d98-b8d6-45a2-ae50-c195b2f13722")
 	)
 	(no_connect
 		(at 86.36 106.68)
 		(uuid "131b7cbd-d07f-4f98-9b0f-e3b08feb4724")
+	)
+	(no_connect
+		(at 54.61 176.53)
+		(uuid "6ec43637-2db5-4ab4-b53f-0db03824562a")
 	)
 	(no_connect
 		(at 167.64 120.65)
@@ -2777,6 +2911,10 @@
 	(no_connect
 		(at 86.36 114.3)
 		(uuid "df6878ae-3b2f-4584-9b81-2029cf8860c8")
+	)
+	(no_connect
+		(at 54.61 166.37)
+		(uuid "fd6d3375-5021-46a6-945d-c55e2359866d")
 	)
 	(no_connect
 		(at 142.24 123.19)
@@ -2821,16 +2959,6 @@
 			(type default)
 		)
 		(uuid "1267428f-1a0f-444b-b3da-ddb1272a877c")
-	)
-	(wire
-		(pts
-			(xy 68.58 172.72) (xy 68.58 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "151018e8-a131-429a-b02c-0da1dc4a9952")
 	)
 	(wire
 		(pts
@@ -2894,13 +3022,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 167.64) (xy 64.77 167.64)
+			(xy 54.61 163.83) (xy 68.58 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "24c69661-69cc-479d-91a8-658ecae7d9df")
+		(uuid "220a56c0-57d1-4aa2-9da2-df30f1eb965f")
 	)
 	(wire
 		(pts
@@ -3161,16 +3289,6 @@
 			(type default)
 		)
 		(uuid "5b923aa6-8975-48f7-aad7-91f5c9730364")
-	)
-	(wire
-		(pts
-			(xy 68.58 165.1) (xy 68.58 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f59649c-e093-43a7-8fe5-d6bb567ee0c6")
 	)
 	(wire
 		(pts
@@ -3554,6 +3672,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 163.83) (xy 68.58 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b21ef628-eff9-4e1f-883b-9dc9e0aac20e")
+	)
+	(wire
+		(pts
 			(xy 62.23 73.66) (xy 64.77 73.66)
 		)
 		(stroke
@@ -3614,16 +3742,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 170.18) (xy 64.77 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8acfb6a-fe4c-4cad-9f9c-3f768686250f")
-	)
-	(wire
-		(pts
 			(xy 107.95 95.25) (xy 107.95 96.52)
 		)
 		(stroke
@@ -3664,6 +3782,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 168.91) (xy 64.77 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43c2b40-d9bc-4062-9db7-57715fd7440d")
+	)
+	(wire
+		(pts
 			(xy 31.75 109.22) (xy 31.75 111.76)
 		)
 		(stroke
@@ -3674,16 +3802,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 165.1) (xy 68.58 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c89f0d0a-15f3-4ddd-a9ab-bb62aa5b5540")
-	)
-	(wire
-		(pts
 			(xy 34.29 86.36) (xy 31.75 86.36)
 		)
 		(stroke
@@ -3691,6 +3809,16 @@
 			(type default)
 		)
 		(uuid "c8cee26b-f39a-4634-b7d3-b1f5dce9e759")
+	)
+	(wire
+		(pts
+			(xy 68.58 171.45) (xy 68.58 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c966e60a-9d26-4796-b142-43fed5e68da0")
 	)
 	(wire
 		(pts
@@ -3884,6 +4012,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 173.99) (xy 64.77 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e396888c-fedb-456b-8223-90cc841b4790")
+	)
+	(wire
+		(pts
 			(xy 219.71 87.63) (xy 219.71 90.17)
 		)
 		(stroke
@@ -4002,16 +4140,6 @@
 		)
 		(uuid "247bd027-01da-4fbf-a729-6d64a151eba8")
 	)
-	(label "AUDIO_L"
-		(at 64.77 170.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "262368c0-a94e-41df-a133-5d67a58182d6")
-	)
 	(label "I2C_SDA"
 		(at 87.63 99.06 0)
 		(effects
@@ -4021,6 +4149,16 @@
 			(justify left bottom)
 		)
 		(uuid "2c266111-fffa-42e8-9740-3bf9e2487bc8")
+	)
+	(label "AUDIO_R"
+		(at 64.77 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f4323c5-0206-4219-af47-c6ea75ee1662")
 	)
 	(label "I2S_BCLK"
 		(at 96.52 83.82 180)
@@ -4052,6 +4190,16 @@
 		)
 		(uuid "64b11d71-8da7-4c11-9b13-e069de1d31e0")
 	)
+	(label "AUDIO_L"
+		(at 64.77 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f2fb34d-63da-41fb-9a1f-e513d9045cdf")
+	)
 	(label "AUDIO_R"
 		(at 24.13 97.79 0)
 		(effects
@@ -4061,16 +4209,6 @@
 			(justify left bottom)
 		)
 		(uuid "768ce245-f494-4706-871f-0a6215778efc")
-	)
-	(label "AUDIO_R"
-		(at 64.77 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "794da189-a492-4e7c-a132-27a2110a7dda")
 	)
 	(label "I2S_WS"
 		(at 96.52 86.36 180)
@@ -4889,89 +5027,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Audio:AudioJack3")
-		(at 49.53 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "182a24ea-d729-4db7-86d8-83b2d818c3da")
-		(property "Reference" "J1"
-			(at 47.625 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AudioJack3"
-			(at 47.625 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
-			(at 49.53 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "R"
-			(uuid "55ca0f4b-6228-4062-8694-0e46c8525351")
-		)
-		(pin "S"
-			(uuid "8b0fd9fe-5976-49b6-a756-ac22e162495a")
-		)
-		(pin "T"
-			(uuid "ddda76c2-11db-4f5a-8734-212f13f044ff")
-		)
-		(instances
-			(project "crakl"
-				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 160.02 82.55 0)
 		(unit 1)
@@ -5683,6 +5738,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Audio:AudioJack3_Switch")
+		(at 49.53 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53c67639-422a-40af-950d-b641e261b54b")
+		(property "Reference" "J1"
+			(at 47.625 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3_Switch"
+			(at 47.625 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
+			(at 49.53 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched Poles (Normalling)"
+			(at 49.53 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "RN"
+			(uuid "be3c5c99-942a-4b3e-b038-afe135e2b6ff")
+		)
+		(pin "S"
+			(uuid "f22d4fbc-ae92-4123-b9da-bc0f4dfe4354")
+		)
+		(pin "T"
+			(uuid "1aabcce1-1920-4b00-acab-1622859e454c")
+		)
+		(pin "TN"
+			(uuid "730d25f3-45f3-41fb-b2d9-00ae9eeb88ea")
+		)
+		(pin "SN"
+			(uuid "86defd17-7220-4c95-9d24-bc554b0a67c9")
+		)
+		(pin "R"
+			(uuid "9716798c-2acc-4701-ba19-6e036ff8c05e")
+		)
+		(instances
+			(project "crakl"
+				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 58.42 49.53 90)
 		(unit 1)
@@ -5837,6 +5984,84 @@
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 68.58 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c4c1170-a7d9-4c3d-ba3e-345999b8fc32")
+		(property "Reference" "#PWR07"
+			(at 68.58 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TX_GNDA"
+			(at 68.58 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 68.58 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e231ea95-95cc-4991-a60f-effcf581f26c")
+		)
+		(instances
+			(project "crakl"
+				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -6507,7 +6732,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 68.58 172.72 270)
+		(at 68.58 171.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6516,9 +6741,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8b63a02d-aa87-478e-85b6-18793b266d70")
+		(uuid "89a37051-24c2-44a7-b15d-55ff64b83e6d")
 		(property "Reference" "#FLG01"
-			(at 70.485 172.72 0)
+			(at 70.485 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,7 +6754,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 72.39 172.7199 90)
+			(at 72.39 171.4499 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6766,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 172.72 0)
+			(at 68.58 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,7 +6777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 172.72 0)
+			(at 68.58 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6563,7 +6788,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 68.58 172.72 0)
+			(at 68.58 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,7 +6799,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f51eeaa0-43b0-4227-bcfd-3f36d47cb322")
+			(uuid "5a697872-969b-4ca4-9735-b7e71ae41bbb")
 		)
 		(instances
 			(project "crakl"
@@ -7820,84 +8045,6 @@
 			(project "crakl"
 				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
 					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 68.58 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d72514f0-e225-412e-9aa7-ba3d0e6ea81a")
-		(property "Reference" "#PWR07"
-			(at 68.58 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TX_GNDA"
-			(at 68.58 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 68.58 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf8624a4-8a5a-4e8c-badf-533c9522a1b1")
-		)
-		(instances
-			(project "crakl"
-				(path "/ec76ee54-ef70-4d06-9859-7c1732765930/6f084dbd-9ce6-44b3-8c14-5fd25461d09a"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
