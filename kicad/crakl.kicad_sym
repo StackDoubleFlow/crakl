@@ -1044,7 +1044,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+		(property "Footprint" "crakl:Texas_RGE0024R_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
 			(at 68.072 -44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1414,7 +1414,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -43.18 90)
+				(at 3.81 -43.18 90)
 				(length 2.54)
 				(name "VSSD"
 					(effects
@@ -1432,7 +1432,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -43.18 90)
+				(at 6.35 -43.18 90)
 				(length 2.54)
 				(name "VSSD"
 					(effects
@@ -1450,7 +1450,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -43.18 90)
+				(at 8.89 -43.18 90)
 				(length 2.54)
 				(name "VSSD"
 					(effects
@@ -1468,7 +1468,7 @@
 				)
 			)
 			(pin power_in line
-				(at 17.78 -43.18 90)
+				(at 11.43 -43.18 90)
 				(length 2.54)
 				(name "VSSD"
 					(effects
@@ -1522,7 +1522,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -43.18 90)
+				(at 13.97 -43.18 90)
 				(length 2.54)
 				(name "VSS"
 					(effects
@@ -1532,6 +1532,78 @@
 					)
 				)
 				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 16.51 -43.18 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 19.05 -43.18 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 21.59 -43.18 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 24.13 -43.18 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1581,7 +1653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm_ThermalVias"
+		(property "Footprint" "crakl:Texas_RGE0024R_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
 			(at 73.406 -64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1843,7 +1915,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -45.72 90)
+				(at 5.08 -48.26 90)
 				(length 2.54)
 				(name "VSSA"
 					(effects
@@ -1861,7 +1933,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -45.72 90)
+				(at 7.62 -48.26 90)
 				(length 2.54)
 				(name "VSSA"
 					(effects
@@ -1879,7 +1951,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -45.72 90)
+				(at 10.16 -48.26 90)
 				(length 2.54)
 				(name "VSSA"
 					(effects
@@ -1897,7 +1969,7 @@
 				)
 			)
 			(pin power_in line
-				(at 17.78 -45.72 90)
+				(at 12.7 -48.26 90)
 				(length 2.54)
 				(name "VSSA"
 					(effects
@@ -1915,7 +1987,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -45.72 90)
+				(at 15.24 -48.26 90)
 				(length 2.54)
 				(name "VSSA"
 					(effects
@@ -2061,9 +2133,9 @@
 				)
 			)
 			(pin power_in line
-				(at 22.86 -45.72 90)
+				(at 17.78 -48.26 90)
 				(length 2.54)
-				(name "GND"
+				(name "VSS"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2078,11 +2150,83 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 20.32 -48.26 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 22.86 -48.26 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 -48.26 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 27.94 -48.26 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(symbol "TAD5242IRGER_1_1"
 			(rectangle
 				(start 0 0)
-				(end 30.48 -43.18)
+				(end 30.48 -45.72)
 				(stroke
 					(width 0)
 					(type solid)

@@ -2580,7 +2580,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm_ThermalVias"
+			(property "Footprint" "crakl:Texas_RGE0024R_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
 				(at 73.406 -64.77 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2842,7 +2842,7 @@
 					)
 				)
 				(pin power_in line
-					(at 10.16 -45.72 90)
+					(at 5.08 -48.26 90)
 					(length 2.54)
 					(name "VSSA"
 						(effects
@@ -2860,7 +2860,7 @@
 					)
 				)
 				(pin power_in line
-					(at 12.7 -45.72 90)
+					(at 7.62 -48.26 90)
 					(length 2.54)
 					(name "VSSA"
 						(effects
@@ -2878,7 +2878,7 @@
 					)
 				)
 				(pin power_in line
-					(at 15.24 -45.72 90)
+					(at 10.16 -48.26 90)
 					(length 2.54)
 					(name "VSSA"
 						(effects
@@ -2896,7 +2896,7 @@
 					)
 				)
 				(pin power_in line
-					(at 17.78 -45.72 90)
+					(at 12.7 -48.26 90)
 					(length 2.54)
 					(name "VSSA"
 						(effects
@@ -2914,7 +2914,7 @@
 					)
 				)
 				(pin power_in line
-					(at 20.32 -45.72 90)
+					(at 15.24 -48.26 90)
 					(length 2.54)
 					(name "VSSA"
 						(effects
@@ -3060,9 +3060,9 @@
 					)
 				)
 				(pin power_in line
-					(at 22.86 -45.72 90)
+					(at 17.78 -48.26 90)
 					(length 2.54)
-					(name "GND"
+					(name "VSS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3077,11 +3077,83 @@
 						)
 					)
 				)
+				(pin power_in line
+					(at 20.32 -48.26 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 22.86 -48.26 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 -48.26 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 27.94 -48.26 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "TAD5242IRGER_1_1"
 				(rectangle
 					(start 0 0)
-					(end 30.48 -43.18)
+					(end 30.48 -45.72)
 					(stroke
 						(width 0)
 						(type solid)
@@ -4108,13 +4180,13 @@
 		(uuid "136deea0-764d-41fa-9e0a-7b8efc09f1d4")
 	)
 	(junction
-		(at 139.7 173.99)
+		(at 139.7 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "215b8edd-520e-4e83-b4cb-3a9978df811f")
 	)
 	(junction
-		(at 134.62 173.99)
+		(at 134.62 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24677c58-24da-41e0-afc4-48eb564ca6ae")
@@ -4144,10 +4216,22 @@
 		(uuid "3c951473-e3df-47a9-900f-9ea1aad1dc38")
 	)
 	(junction
+		(at 142.24 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ff06089-0274-4430-8d98-25a3ccb11cba")
+	)
+	(junction
 		(at 97.79 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "482d650a-a2d2-4c12-9af3-4288f8f6b08f")
+	)
+	(junction
+		(at 127 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f46c152-e023-45ac-a9e0-3f7c1e18a7f9")
 	)
 	(junction
 		(at 259.08 36.83)
@@ -4210,7 +4294,7 @@
 		(uuid "a0337692-ade1-47a5-86eb-4dec705e6c70")
 	)
 	(junction
-		(at 137.16 173.99)
+		(at 137.16 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a25d570a-6730-43ba-a427-1de896fcb361")
@@ -4234,7 +4318,7 @@
 		(uuid "b81a5323-0b80-4531-8a14-1a3378571b95")
 	)
 	(junction
-		(at 132.08 173.99)
+		(at 132.08 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c43af3bb-da1c-4864-9a49-3b28f1ef1f58")
@@ -4256,6 +4340,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cccf5b24-0e77-4dd0-acd9-e49819ddb384")
+	)
+	(junction
+		(at 144.78 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0fd20ed-0828-47c1-9a51-35fce2ede2f0")
 	)
 	(junction
 		(at 105.41 151.13)
@@ -4282,7 +4372,7 @@
 		(uuid "fbd2ceba-f8d3-4f0d-b42b-8f84d5491413")
 	)
 	(junction
-		(at 129.54 173.99)
+		(at 129.54 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fcc132bc-2e00-4960-8482-6bab4629c960")
@@ -4351,6 +4441,26 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 176.53) (xy 137.16 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b12de2-3bb8-4ee1-946c-a7b42a7fc499")
+	)
+	(wire
+		(pts
+			(xy 127 176.53) (xy 129.54 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09def351-d0fd-4c93-bdef-ece0731d5a62")
+	)
+	(wire
+		(pts
 			(xy 130.81 83.82) (xy 130.81 95.25)
 		)
 		(stroke
@@ -4391,16 +4501,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 173.99) (xy 142.24 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12149009-63d8-4ddf-a670-a1763d53df36")
-	)
-	(wire
-		(pts
 			(xy 198.12 36.83) (xy 198.12 39.37)
 		)
 		(stroke
@@ -4408,16 +4508,6 @@
 			(type default)
 		)
 		(uuid "137964dc-0b77-47bb-a84c-cb4a9a8c5a89")
-	)
-	(wire
-		(pts
-			(xy 129.54 171.45) (xy 129.54 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13c81ab7-1068-44fe-bd61-d0650e3bda24")
 	)
 	(wire
 		(pts
@@ -4528,6 +4618,16 @@
 			(type default)
 		)
 		(uuid "22568615-c3b5-400a-8c87-ac9955d61ac9")
+	)
+	(wire
+		(pts
+			(xy 144.78 176.53) (xy 147.32 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "265aef7c-9bfe-4205-b0a8-37828b9f2002")
 	)
 	(wire
 		(pts
@@ -4661,6 +4761,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 173.99) (xy 124.46 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe4e865-ab9a-4934-b651-9dedd8089914")
+	)
+	(wire
+		(pts
 			(xy 232.41 62.23) (xy 232.41 64.77)
 		)
 		(stroke
@@ -4668,16 +4778,6 @@
 			(type default)
 		)
 		(uuid "410cbad1-3fdd-4ccd-a63f-a79b74f0a253")
-	)
-	(wire
-		(pts
-			(xy 132.08 171.45) (xy 132.08 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "418142bc-6fea-4b22-b57e-2d47255a17b0")
 	)
 	(wire
 		(pts
@@ -4731,6 +4831,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 173.99) (xy 127 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d6e74b8-5cb0-4198-bb92-704442bf4c25")
+	)
+	(wire
+		(pts
 			(xy 116.84 153.67) (xy 105.41 153.67)
 		)
 		(stroke
@@ -4761,7 +4871,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 173.99) (xy 132.08 173.99)
+			(xy 129.54 176.53) (xy 132.08 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4831,6 +4941,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 176.53) (xy 129.54 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc0f1b2-51cd-4469-831d-25ca6629d858")
+	)
+	(wire
+		(pts
+			(xy 142.24 176.53) (xy 142.24 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60fd52ee-068b-459e-8d36-7f1af3b7f07b")
+	)
+	(wire
+		(pts
 			(xy 25.4 86.36) (xy 40.64 86.36)
 		)
 		(stroke
@@ -4871,7 +5001,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 173.99) (xy 129.54 176.53)
+			(xy 129.54 176.53) (xy 129.54 179.07)
 		)
 		(stroke
 			(width 0)
@@ -4971,6 +5101,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 173.99) (xy 144.78 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "801e174d-a5bd-4325-8e33-19360dc5f670")
+	)
+	(wire
+		(pts
 			(xy 130.81 44.45) (xy 146.05 44.45)
 		)
 		(stroke
@@ -4981,7 +5121,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 173.99) (xy 139.7 173.99)
+			(xy 137.16 176.53) (xy 139.7 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5111,16 +5251,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 171.45) (xy 137.16 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98a74b26-0978-4b2c-87e0-5217d0083441")
-	)
-	(wire
-		(pts
 			(xy 111.76 163.83) (xy 111.76 166.37)
 		)
 		(stroke
@@ -5128,6 +5258,16 @@
 			(type default)
 		)
 		(uuid "98ca317a-7261-4e0c-bcbe-e03ce4426b71")
+	)
+	(wire
+		(pts
+			(xy 142.24 176.53) (xy 144.78 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9914fff6-fa03-4736-8818-8a2dac283ff5")
 	)
 	(wire
 		(pts
@@ -5241,7 +5381,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 171.45) (xy 139.7 173.99)
+			(xy 139.7 173.99) (xy 139.7 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5291,7 +5431,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 173.99) (xy 137.16 173.99)
+			(xy 134.62 176.53) (xy 137.16 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5361,7 +5501,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 173.99) (xy 134.62 173.99)
+			(xy 132.08 176.53) (xy 134.62 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5391,7 +5531,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 173.99) (xy 142.24 173.99)
+			(xy 139.7 176.53) (xy 142.24 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5431,7 +5571,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 171.45) (xy 134.62 173.99)
+			(xy 134.62 173.99) (xy 134.62 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5598,6 +5738,36 @@
 			(type default)
 		)
 		(uuid "e9a70e48-71d1-45d8-90da-8b6831dacf08")
+	)
+	(wire
+		(pts
+			(xy 124.46 176.53) (xy 127 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec6a81a1-cb33-4914-9187-b6514b92ce91")
+	)
+	(wire
+		(pts
+			(xy 132.08 176.53) (xy 132.08 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc68412-585f-4e5b-ba42-457521510af3")
+	)
+	(wire
+		(pts
+			(xy 147.32 173.99) (xy 147.32 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0db511-12cf-4466-a555-2b249a25f9a7")
 	)
 	(wire
 		(pts
@@ -9020,7 +9190,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm_ThermalVias"
+		(property "Footprint" "crakl:Texas_RGE0024R_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
 			(at 192.786 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9138,6 +9308,18 @@
 		)
 		(pin "20"
 			(uuid "738d6d46-ab83-4d2d-89b2-eff9774dec22")
+		)
+		(pin "A4"
+			(uuid "36f86bfb-f2d1-45e7-b3b4-838e620bfc32")
+		)
+		(pin "A3"
+			(uuid "e1edf5a5-f41e-435a-9887-333c02345136")
+		)
+		(pin "A2"
+			(uuid "eaf0b306-77aa-4038-ba1e-7a8304a46b4f")
+		)
+		(pin "A1"
+			(uuid "2c561316-2cbd-4749-81cd-e7d39ca5e55a")
 		)
 		(instances
 			(project "crakl_receiver"
@@ -9310,7 +9492,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 176.53 0)
+		(at 129.54 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9321,7 +9503,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5f7f43c-4b27-47a1-89de-eed4fca07db3")
 		(property "Reference" "#PWR041"
-			(at 129.54 182.88 0)
+			(at 129.54 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9332,7 +9514,7 @@
 			)
 		)
 		(property "Value" "RX_GND"
-			(at 129.54 181.61 0)
+			(at 129.54 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9342,7 +9524,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 176.53 0)
+			(at 129.54 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9353,7 +9535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 176.53 0)
+			(at 129.54 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9364,7 +9546,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 176.53 0)
+			(at 129.54 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -280,6 +280,27 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(58, 58, 58)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "I2S",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(254, 0, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 0, 1)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -287,7 +308,20 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "RX_GND"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "/I2S*"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "RX_3V3"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
