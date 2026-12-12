@@ -6,7 +6,7 @@
 #define TONE_FREQ   1000
 #define NUM_FRAMES  (SAMPLE_RATE / TONE_FREQ)
 
-void app_main(void) {
+void app_main() {
     printf("hello world\n");
 
     i2s_chan_handle_t tx_handle;
