@@ -4,10 +4,10 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -1.75 0)
+		(at 0 -2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "5deba3c5-5625-4fbe-91bf-fee2d7f9d648")
+		(uuid "90ab3df4-f800-4515-9295-145748e41550")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 		)
 	)
 	(property "Value" "P70-10X0045R"
-		(at 0 1 0)
+		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "7b81575e-4a7c-47b9-b8d2-7e9559b4724b")
+		(uuid "52cae226-a064-42b7-896a-59b02fc9602c")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "05780568-0618-41c0-8c6c-9a5543f2792d")
+		(uuid "f6aa24b5-5fd1-49a8-8847-2fe7340d9353")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "369f3785-a79c-43be-8189-f5a063598067")
+		(uuid "e952b51e-0520-41e9-8397-70c1db1d09ce")
 		(effects
 			(font
 				(size 1 1)
@@ -55,11 +55,22 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2 -2)
+		(end 18 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c0665c1e-3a85-488a-88e3-74f2f84fca1b")
+	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.5 0)
+		(at 0 4 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "709f037f-a9fd-4ac8-9f44-75c1fc708a16")
+		(uuid "4bf98403-b0cb-4ca6-a64c-803b1dbde6c4")
 		(effects
 			(font
 				(size 1 1)
@@ -72,7 +83,35 @@
 		(size 2.2 2.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 90)
-		(uuid "8fe4b826-c9f2-437e-b1c6-8cd7b678fcab")
+		(uuid "f3652513-1cb9-4a3e-b0c0-3c9b0e086030")
+	)
+	(pad "2" smd circle
+		(at 4 0 180)
+		(size 2.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(uuid "5bd801cd-3592-469d-91c0-169bc80b7516")
+	)
+	(pad "3" smd circle
+		(at 8 0 180)
+		(size 2.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(uuid "36f9f2a0-f734-4780-a63b-c6305f3bd65e")
+	)
+	(pad "4" smd circle
+		(at 12 0 180)
+		(size 2.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(uuid "ca4b157f-cd30-4248-b8c4-bef25e92550d")
+	)
+	(pad "5" smd circle
+		(at 16 0 180)
+		(size 2.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(uuid "3d14241d-6f98-42a8-8b9a-ff99085674e2")
 	)
 	(embedded_fonts no)
 )
